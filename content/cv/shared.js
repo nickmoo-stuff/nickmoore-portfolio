@@ -37,7 +37,7 @@ window.PORTFOLIO.cvShared = {
       "employer": "Moore Music / Disco To Go",
       "dates": "Earlier career",
       "bullets": [
-        "Helped organise over 100 live music events and a local music festival",
+        "Organised over 100 live music events and a local music festival",
         "Managed live sound, equipment, and creative production"
       ]
     },
