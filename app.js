@@ -107,9 +107,9 @@ function renderCV(){
  heading.append(contact);head.append(heading);page.append(head);
  function block(title){let h=el('h3','cv-heading',title);page.append(h)}
  block('Professional Profile');page.append(p(v.summary));block('Key Skills');page.append(p((v.skills||[]).join('  •  ')));
- block('Experience');(v.roleIds||[]).forEach(rid=>{let r=(shared.roles||[]).find(x=>x.id===rid);if(!r)return;let e=el('div','cv-entry');e.append(el('h4','',r.title),p([r.employer,r.dates].filter(Boolean).join(' | '),'cv-meta'));let ul=el('ul');(r.bullets||[]).forEach(t=>ul.append(el('li','',t)));e.append(ul);page.append(e)});
+ block('Experience');(v.roleIds||[]).forEach(rid=>{let r=(shared.roles||[]).find(x=>x.id===rid);if(!r)return;let e=el('div','cv-entry');e.append(el('h4','',r.title),p([r.employer,r.dates].filter(Boolean).join(' | '),'cv-meta'));let ul=el('ul');(r.bullets||[]).forEach(t=>ul.append(el('li','',t.replace(/[.,]+$/,''))));e.append(ul);page.append(e)});
  block('Qualifications and Development');page.lastElementChild.classList.add('cv-print-page-break');(v.qualificationIds||[]).forEach(qid=>{let q=(shared.qualifications||[]).find(x=>x.id===qid);if(q)page.append(p(q.title+' — '+q.status,'cv-qualification'))});
- block('Tech competencies');(v.competencyGroups||[]).forEach(name=>{let group=el('div','cv-competency');group.append(el('h4','',name),p((shared.techCompetencies?.[name]||[]).join('  •  ')));page.append(group)});
+ block('Tech competencies');(v.competencyGroups||[]).forEach(name=>{let group=el('div','cv-competency');group.append(el('h4','',name),p([...(shared.techCompetencies?.[name]||[]),...(name==='Digital communications'&&['broad','local-government','social-media-web'].includes(id)?['LinkedIn for local government','Nextdoor for local government']:[])].join('  •  ')));page.append(group)});
  preview.replaceChildren(page);if(updateHash)history.replaceState(null,'','#cv-'+id);
  }
  ids.forEach(id=>{let b=el('button','cv-choice',versions[id].title);b.type='button';b.dataset.version=id;b.addEventListener('click',()=>show(id));select.append(b)});

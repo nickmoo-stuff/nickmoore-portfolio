@@ -105,3 +105,5 @@ Live shop spotlight, expanded professional experience, five tailored CVs and tec
 
 ## Editorial standard
 Use the Oxford (serial) comma in every prose list of three or more items, including website copy, CVs, and future content. Preserve official names, titles, and verbatim quotations. Do not insert commas into two-item lists or compound phrases.
+
+CV bullet points and bullet-separated competency items must not end with a comma or full stop. Retain internal punctuation, including Oxford commas, and normal sentence punctuation in prose paragraphs.

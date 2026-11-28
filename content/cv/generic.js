@@ -27,7 +27,7 @@ window.PORTFOLIO.cvVersions["broad"] = {
   "competencyGroups": [
     "Customer services",
     "Digital communications",
-    "Audio",
+    "Audio and Video",
     "AI, web and Android, cloud",
     "Cybersecurity",
     "Local government"

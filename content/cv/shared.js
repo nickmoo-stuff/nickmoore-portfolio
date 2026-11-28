@@ -12,11 +12,11 @@ window.PORTFOLIO.cvShared = {
       "employer": "Leeds City Council",
       "dates": "2012–2026",
       "bullets": [
-        "Fourteen years across digital communications, web content, and customer service.",
-        "Led a small social media team and advised stakeholders across council services.",
-        "Wrote, proofread, and published CMS content; used analytics to support decisions.",
-        "Contributed to an organic public-awareness campaign reaching over 3 million people.",
-        "Project management."
+        "Fourteen years across digital communications, web content, and customer service",
+        "Led a small social media team and advised stakeholders across council services",
+        "Wrote, proofread, and published CMS content; used analytics to support decisions",
+        "Arranged an organic public-awareness campaign reaching over 3 million people",
+        "Project management"
       ]
     },
     {
@@ -25,10 +25,10 @@ window.PORTFOLIO.cvShared = {
       "employer": "Cambridge Regional College / Leeds College of Music",
       "dates": "2007–08 / 2010–11",
       "bullets": [
-        "Student representation, stakeholder engagement and leadership.",
-        "Served on the Board of Governors at Leeds College of Music.",
-        "Bookkeeping, budgeting, and annual accounts.",
-        "Project management."
+        "Student representation, stakeholder engagement, and leadership",
+        "Served on the Board of Governors at Leeds College of Music",
+        "Bookkeeping, budgeting, and annual accounts",
+        "Project management"
       ]
     },
     {
@@ -37,8 +37,8 @@ window.PORTFOLIO.cvShared = {
       "employer": "Moore Music / Disco To Go",
       "dates": "Earlier career",
       "bullets": [
-        "Helped organise over 100 live music events and a local music festival.",
-        "Managed live sound, equipment, and creative production."
+        "Helped organise over 100 live music events and a local music festival",
+        "Managed live sound, equipment, and creative production"
       ]
     },
     {
@@ -47,11 +47,11 @@ window.PORTFOLIO.cvShared = {
       "employer": "Young Lives Cambridgeshire",
       "dates": "2007–2009",
       "bullets": [
-        "Designed their new website using Joomla CMS; email marketing and graphic design.",
-        "Level 3 qualification in Mentoring; Entry Level Youth Work; Child Protection and Safeguarding.",
-        "Delivered audio, video, and animation workshops to NEET young people in remote and hard-to-reach communities through the Jam Van multimedia outreach van.",
-        "Assisted with and wrote funding bids.",
-        "Created and maintained Huntingdonshire Youth Bank's funding panel website and assisted with panel administration."
+        "Designed their new website using Joomla CMS; email marketing and graphic design",
+        "Level 3 qualification in Mentoring; Entry Level Youth Work; Child Protection and Safeguarding",
+        "Delivered audio, video, and animation workshops to NEET young people in remote and hard-to-reach communities through the Jam Van multimedia outreach van",
+        "Assisted with and wrote funding bids",
+        "Created and maintained Huntingdonshire Youth Bank's funding panel website and assisted with panel administration"
       ]
     }
   ],
@@ -123,15 +123,29 @@ window.PORTFOLIO.cvShared = {
       "Clipchamp",
       "CapCut",
       "KineMaster",
-      "SharePoint"
+      "SharePoint",
+      "Accessibility",
+      "Legal and copyright compliance",
+      "Marketing consent",
+      "Behaviour change",
+      "Viral formats",
+      "Paid and organic techniques",
+      "Demographics and profiles"
     ],
-    "Audio": [
+    "Audio and Video": [
       "Logic Pro",
       "REAPER",
       "Multi-platform publishing",
       "Studio hardware",
       "Diagnostics and troubleshooting",
-      "Podcasting"
+      "Podcasting",
+      "Creative editing and exporting",
+      "YouTube Studio",
+      "Clipchamp",
+      "Subtitles and captions",
+      "File formats, resolutions, and structures",
+      "CapCut",
+      "KineMaster"
     ],
     "AI, web and Android, cloud": [
       "SharePoint",

@@ -1,6 +1,6 @@
 window.PORTFOLIO.cvVersions["social-media-web"] = {
   "title": "Social Media and Web",
-  "summary": "Digital communications specialist with leadership experience, content design, analytics, social media strategy and web publishing.",
+  "summary": "Digital communications specialist with leadership experience, content design, analytics, social media strategy, and web publishing.",
   "skills": [
     "Social media strategy",
     "CMS publishing",
@@ -26,6 +26,6 @@ window.PORTFOLIO.cvVersions["social-media-web"] = {
   "competencyGroups": [
     "Digital communications",
     "AI, web and Android, cloud",
-    "Audio"
+    "Audio and Video"
   ]
 };
