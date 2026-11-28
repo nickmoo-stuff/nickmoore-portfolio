@@ -142,6 +142,7 @@ window.PORTFOLIO.cvShared = {
       "Creative editing and exporting",
       "YouTube Studio",
       "Clipchamp",
+      "Microphones, lighting, and other hardware optimisation",
       "Subtitles and captions",
       "File formats, resolutions, and structures",
       "CapCut",
