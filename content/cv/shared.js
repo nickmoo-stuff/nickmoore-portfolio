@@ -94,12 +94,52 @@ window.PORTFOLIO.cvShared = {
     {
       "id": "l2-digital-ai",
       "title": "Level 2 Award in Digital and IT Skills (Introduction to AI)",
-      "status": "Currently studying — expected award December 2026"
+      "status": "Awarded, awaiting certificate"
     },
     {
       "id": "ncfe-l2-cyber",
       "title": "NCFE L2 Certificate in the Principles of Cyber Security",
-      "status": "Currently studying — expected award December 2026"
+      "status": "Awarded, awaiting certificate"
+    },
+    {
+      "id": "professional-it-1",
+      "title": "Cisco Networking Academy: IT Customer Support Basics",
+      "status": "Completed"
+    },
+    {
+      "id": "professional-it-2",
+      "title": "Cisco Networking Academy: Networking Basics",
+      "status": "Completed"
+    },
+    {
+      "id": "professional-it-3",
+      "title": "Immersive Labs: Cyber Fundamentals",
+      "status": "Completed"
+    },
+    {
+      "id": "professional-it-4",
+      "title": "Cisco Networking Academy: Security Operations and the Defense Analyst",
+      "status": "In progress"
+    },
+    {
+      "id": "professional-it-5",
+      "title": "Cisco Networking Academy: Data and Tools for Defense Analysts",
+      "status": "In progress"
+    },
+    {
+      "id": "professional-it-6",
+      "title": "Cisco Networking Academy: Introduction to Splunk",
+      "status": "In progress"
+    },
+    {
+      "id": "professional-it-7",
+      "title": "Cisco Networking Academy: Cyber Threat Management",
+      "status": "In progress"
+    },
+    {
+      "id": "professional-it-8",
+      "title": "Cisco Networking Academy: Endpoint Security",
+      "status": "In progress"
     }
   ],
   "techCompetencies": {

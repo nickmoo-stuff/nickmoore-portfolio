@@ -96,19 +96,30 @@ window.PORTFOLIO.qualifications = [
   {
     "id": "l2-digital-ai",
     "title": "Level 2 Award in Digital and IT Skills (Introduction to AI)",
-    "summary": "Currently studying — expected award December 2026.",
-    "status": "Studying",
+    "summary": "Awarded, awaiting certificate",
+    "status": "Awarded, awaiting certificate",
     "tags": [
-      "Expected December 2026"
+      "Awarded December 2026"
     ]
   },
   {
     "id": "ncfe-l2-cyber",
     "title": "NCFE L2 Certificate in the Principles of Cyber Security",
-    "summary": "Currently studying — expected award December 2026.",
-    "status": "Studying",
+    "summary": "Awarded, awaiting certificate",
+    "status": "Awarded, awaiting certificate",
     "tags": [
-      "Expected December 2026"
+      "Awarded December 2026"
+    ]
+  },
+  {
+    "id": "cyber-it-development",
+    "title": "Cybersecurity and IT Professional Development",
+    "summary": "Industry training through Cisco Networking Academy and Immersive Labs.",
+    "detail": "**Completed**\n\nCisco Networking Academy: IT Customer Support Basics\n\nCisco Networking Academy: Networking Basics\n\nImmersive Labs: Cyber Fundamentals\n\n**In progress**\n\nCisco Networking Academy: Security Operations and the Defense Analyst\n\nCisco Networking Academy: Data and Tools for Defense Analysts\n\nCisco Networking Academy: Introduction to Splunk\n\nCisco Networking Academy: Cyber Threat Management\n\nCisco Networking Academy: Endpoint Security",
+    "tags": [
+      "Cybersecurity",
+      "IT support",
+      "Networking"
     ]
   }
 ];

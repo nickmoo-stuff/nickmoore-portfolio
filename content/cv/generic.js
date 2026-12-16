@@ -22,7 +22,15 @@ window.PORTFOLIO.cvVersions["broad"] = {
     "mentoring",
     "l2-website-design",
     "l2-digital-ai",
-    "ncfe-l2-cyber"
+    "ncfe-l2-cyber",
+    "professional-it-1",
+    "professional-it-2",
+    "professional-it-3",
+    "professional-it-4",
+    "professional-it-5",
+    "professional-it-6",
+    "professional-it-7",
+    "professional-it-8"
   ],
   "competencyGroups": [
     "Customer services",

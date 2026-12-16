@@ -21,7 +21,8 @@ window.PORTFOLIO.cvVersions["local-government"] = {
     "mentoring",
     "l2-website-design",
     "l2-digital-ai",
-    "ncfe-l2-cyber"
+    "ncfe-l2-cyber",
+    "professional-it-1"
   ],
   "competencyGroups": [
     "Local government",
