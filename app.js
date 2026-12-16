@@ -109,6 +109,7 @@ function renderCV(){
  block('Professional Profile');page.append(p(v.summary));block('Key Skills');page.append(p((v.skills||[]).join('  •  ')));
  block('Experience');(v.roleIds||[]).forEach(rid=>{let r=(shared.roles||[]).find(x=>x.id===rid);if(!r)return;let e=el('div','cv-entry');e.append(el('h4','',r.title),p([r.employer,r.dates].filter(Boolean).join(' | '),'cv-meta'));let ul=el('ul');(r.bullets||[]).forEach(t=>ul.append(el('li','',t.replace(/[.,]+$/,''))));e.append(ul);page.append(e)});
  block('Qualifications and Development');page.lastElementChild.classList.add('cv-print-page-break');(v.qualificationIds||[]).forEach(qid=>{let q=(shared.qualifications||[]).find(x=>x.id===qid);if(q)page.append(p(q.title+' — '+q.status,'cv-qualification'))});
+ block('Accolades and Achievements');page.append(p('Adult Learner of the Year — Greater Manchester Skills Awards 2027','cv-qualification'),p('Nominated — awards ceremony date TBC','cv-meta'));
  block('Tech competencies');(v.competencyGroups||[]).forEach(name=>{let group=el('div','cv-competency');group.append(el('h4','',name),p([...(shared.techCompetencies?.[name]||[]),...(name==='Digital communications'&&['broad','local-government','social-media-web'].includes(id)?['LinkedIn for local government','Nextdoor for local government']:[])].join('  •  ')));page.append(group)});
  preview.replaceChildren(page);if(updateHash)history.replaceState(null,'','#cv-'+id);
  }
