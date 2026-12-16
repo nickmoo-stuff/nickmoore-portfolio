@@ -28,8 +28,8 @@ window.PORTFOLIO.cvVersions["cybersecurity-tech"] = {
     "professional-it-4",
     "professional-it-5",
     "professional-it-6",
-    "professional-it-7",
-    "professional-it-8"
+    "professional-it-8",
+    "professional-it-7"
   ],
   "competencyGroups": [
     "Cybersecurity",

@@ -132,13 +132,13 @@ window.PORTFOLIO.cvShared = {
       "status": "In progress"
     },
     {
-      "id": "professional-it-7",
-      "title": "Cisco Networking Academy: Cyber Threat Management",
+      "id": "professional-it-8",
+      "title": "Cisco Networking Academy: Endpoint Security",
       "status": "In progress"
     },
     {
-      "id": "professional-it-8",
-      "title": "Cisco Networking Academy: Endpoint Security",
+      "id": "professional-it-7",
+      "title": "Cisco Networking Academy: Cyber Threat Management",
       "status": "In progress"
     }
   ],
