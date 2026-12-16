@@ -208,12 +208,15 @@ window.PORTFOLIO.cvShared = {
     "Cybersecurity": [
       "Linux",
       "Oracle VirtualBox",
-      "Kali"
+      "Kali",
+      "Networking",
+      "Cisco Packet Tracer",
+      "GRC"
     ],
     "Local government": [
       "Procurement frameworks and tendering",
       "GDPR",
-      "DPIA",
+      "Data Protection Act 2018",
       "Recruitment",
       "Equality and diversity",
       "Mental health awareness",
