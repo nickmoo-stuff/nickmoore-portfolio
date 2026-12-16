@@ -1,5 +1,12 @@
 window.PORTFOLIO.achievements = [
   {
+    id: "adult-learner-2027",
+    title: "Adult Learner of the Year — Greater Manchester Skills Awards 2027",
+    icon: "🏆",
+    summary: "Nominated for Adult Learner of the Year at the Greater Manchester Skills Awards 2027.",
+    detail: "Status: Nominated — awards ceremony date TBC."
+  },
+  {
     id: "countdown",
     title: "Countdown Appearance",
     icon: "📺",
