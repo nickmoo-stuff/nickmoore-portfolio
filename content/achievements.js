@@ -7,6 +7,25 @@ window.PORTFOLIO.achievements = [
     detail: "Status: Nominated — awards ceremony date TBC."
   },
   {
+    "id": "comms2point0-recognition",
+    "title": "Comms 2.0 — Guest Article Recognition",
+    "icon": "✍️",
+    "summary": "Guest Article of the Month in January 2019, followed by an invitation to contribute again in 2023.",
+    "detail": "January 2019 — Guest Article of the Month: Our top 10 Facebook posts and why they worked: lessons from Leeds City Council [1]\n\nJune 2023 — Invited guest article: 2023 social media observations from the front line [2]",
+    "sources": [
+      {
+        "id": 1,
+        "label": "Our top 10 Facebook posts and why they worked: lessons from Leeds City Council",
+        "url": "https://comms2point0.co.uk/comms2point0/2019/1/22/our-top-10-facebook-posts-and-why-they-worked-lessons-from-leeds-city-council"
+      },
+      {
+        "id": 2,
+        "label": "2023 social media observations from the front line",
+        "url": "https://comms2point0.co.uk/comms2point0/2023/6/5/2023-social-media-observations-from-the-front-line"
+      }
+    ]
+  },
+  {
     id: "countdown",
     title: "Countdown Appearance",
     icon: "📺",
