@@ -87,10 +87,10 @@ window.PORTFOLIO.qualifications = [
   {
     "id": "l2-website-design",
     "title": "Level 2 Award in Website Design and Development",
-    "summary": "Currently studying — expected award December 2026.",
-    "status": "Studying",
+    "summary": "Awarded December 2026.",
+    "status": "Awarded",
     "tags": [
-      "Expected December 2026"
+      "Awarded December 2026"
     ]
   },
   {
@@ -115,11 +115,21 @@ window.PORTFOLIO.qualifications = [
     "id": "cyber-it-development",
     "title": "Cybersecurity and IT Professional Development",
     "summary": "Industry training through Cisco Networking Academy and Immersive Labs.",
-    "detail": "**Completed**\n\nCisco Networking Academy: IT Customer Support Basics\n\nCisco Networking Academy: Networking Basics\n\nImmersive Labs: Cyber Fundamentals\n\n**In progress**\n\nCisco Networking Academy: Security Operations and the Defense Analyst\n\nCisco Networking Academy: Data and Tools for Defense Analysts\n\nCisco Networking Academy: Introduction to Splunk\n\nCisco Networking Academy: Endpoint Security\n\nCisco Networking Academy: Cyber Threat Management",
+    "detail": "**Completed**\n\nCisco Networking Academy: IT Customer Support Basics\n\nCisco Networking Academy: Networking Basics\n\nImmersive Labs: Cyber Fundamentals\n\nCisco Networking Academy: Introduction to Modern AI\n\nChatGPT (Open AI) Security, Privacy and Ethical Hacking\n\n**In progress**\n\nCisco Networking Academy: Security Operations and the Defense Analyst\n\nCisco Networking Academy: Data and Tools for Defense Analysts\n\nCisco Networking Academy: Introduction to Splunk\n\nCisco Networking Academy: Endpoint Security\n\nCisco Networking Academy: Cyber Threat Management",
     "tags": [
       "Cybersecurity",
       "IT support",
       "Networking"
+    ]
+  },
+  {
+    "id": "gdpr-diploma-alison",
+    "title": "Diploma in GDPR and Data Protection (Alison.com)",
+    "status": "Awarded",
+    "summary": "Awarded December 2026.",
+    "tags": [
+      "Data protection",
+      "GDPR"
     ]
   }
 ];

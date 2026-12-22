@@ -21,7 +21,10 @@ window.PORTFOLIO.cvVersions["social-media-web"] = {
     "mentoring",
     "l2-website-design",
     "l2-digital-ai",
-    "ncfe-l2-cyber"
+    "ncfe-l2-cyber",
+    "gdpr-diploma-alison",
+    "cisco-modern-ai",
+    "chatgpt-security-privacy"
   ],
   "competencyGroups": [
     "Digital communications",

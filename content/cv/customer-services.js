@@ -21,7 +21,8 @@ window.PORTFOLIO.cvVersions["customer-services"] = {
     "l2-website-design",
     "l2-digital-ai",
     "ncfe-l2-cyber",
-    "professional-it-1"
+    "professional-it-1",
+    "gdpr-diploma-alison"
   ],
   "competencyGroups": [
     "Customer services",

@@ -30,7 +30,10 @@ window.PORTFOLIO.cvVersions["broad"] = {
     "professional-it-5",
     "professional-it-6",
     "professional-it-8",
-    "professional-it-7"
+    "professional-it-7",
+    "gdpr-diploma-alison",
+    "cisco-modern-ai",
+    "chatgpt-security-privacy"
   ],
   "competencyGroups": [
     "Customer services",

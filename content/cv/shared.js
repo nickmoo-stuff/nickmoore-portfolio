@@ -89,7 +89,7 @@ window.PORTFOLIO.cvShared = {
     {
       "id": "l2-website-design",
       "title": "Level 2 Award in Website Design and Development",
-      "status": "Currently studying — expected award December 2026"
+      "status": "Awarded"
     },
     {
       "id": "l2-digital-ai",
@@ -140,6 +140,21 @@ window.PORTFOLIO.cvShared = {
       "id": "professional-it-7",
       "title": "Cisco Networking Academy: Cyber Threat Management",
       "status": "In progress"
+    },
+    {
+      "id": "gdpr-diploma-alison",
+      "title": "Diploma in GDPR and Data Protection (Alison.com)",
+      "status": "Awarded"
+    },
+    {
+      "id": "cisco-modern-ai",
+      "title": "Cisco Networking Academy: Introduction to Modern AI",
+      "status": "Completed"
+    },
+    {
+      "id": "chatgpt-security-privacy",
+      "title": "ChatGPT (Open AI) Security, Privacy and Ethical Hacking",
+      "status": "Completed"
     }
   ],
   "techCompetencies": {
