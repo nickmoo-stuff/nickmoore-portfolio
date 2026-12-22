@@ -74,12 +74,17 @@ window.PORTFOLIO.cvShared = {
     {
       "id": "security-plus",
       "title": "CompTIA Security+ SY0-701",
-      "status": "Studying — not awarded"
+      "status": "Studying — not awarded, on hold pending previous course provider investigation"
     },
     {
       "id": "crest-cpsa",
       "title": "CREST CPSA/CPIA or equivalent",
-      "status": "Planned — not awarded"
+      "status": "On hold pending previous course provider investigation"
+    },
+    {
+      "id": "l3-networking-cyber",
+      "title": "Level 3 Diploma: Networking and Cybersecurity",
+      "status": "Planned for early 2027"
     },
     {
       "id": "mentoring",
@@ -89,7 +94,7 @@ window.PORTFOLIO.cvShared = {
     {
       "id": "l2-website-design",
       "title": "Level 2 Award in Website Design and Development",
-      "status": "Awarded"
+      "status": "Awarded, awaiting certificate"
     },
     {
       "id": "l2-digital-ai",
