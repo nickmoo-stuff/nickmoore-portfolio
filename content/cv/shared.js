@@ -83,7 +83,7 @@ window.PORTFOLIO.cvShared = {
     },
     {
       "id": "l3-networking-cyber",
-      "title": "Level 3 Diploma: Networking and Cybersecurity",
+      "title": "Level 3 Diploma: Networking & Cybersecurity",
       "status": "Planned for early 2027"
     },
     {
@@ -160,6 +160,11 @@ window.PORTFOLIO.cvShared = {
       "id": "chatgpt-security-privacy",
       "title": "ChatGPT (Open AI) Security, Privacy and Ethical Hacking",
       "status": "Completed"
+    },
+    {
+      "id": "computer-networking-diploma-alison",
+      "title": "Diploma in Computer Networking (Alison.com)",
+      "status": "Awarded"
     }
   ],
   "techCompetencies": {

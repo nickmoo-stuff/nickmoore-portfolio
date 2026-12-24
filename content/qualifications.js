@@ -131,5 +131,15 @@ window.PORTFOLIO.qualifications = [
       "Data protection",
       "GDPR"
     ]
+  },
+  {
+    "id": "computer-networking-diploma-alison",
+    "title": "Diploma in Computer Networking (Alison.com)",
+    "status": "Awarded",
+    "summary": "Awarded December 2026.",
+    "tags": [
+      "Networking",
+      "IT"
+    ]
   }
 ];

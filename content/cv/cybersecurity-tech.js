@@ -28,7 +28,8 @@ window.PORTFOLIO.cvVersions["cybersecurity-tech"] = {
     "professional-it-3",
     "gdpr-diploma-alison",
     "cisco-modern-ai",
-    "chatgpt-security-privacy"
+    "chatgpt-security-privacy",
+    "computer-networking-diploma-alison"
   ],
   "competencyGroups": [
     "Cybersecurity",
