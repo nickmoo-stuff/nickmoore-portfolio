@@ -96,22 +96,23 @@ function renderCV(){
  let s=intro(section('cv'),'Choose a tailored CV, preview it in an A4 layout, then print or save it as a PDF. All versions share the same editable career records.');
  let select=el('div','cv-options'),preview=el('div','cv-preview'),tools=el('div','cv-tools');
  let versions=data.cvVersions||{},shared=data.cvShared||{};let ids=Object.keys(versions);
- let print=el('button','btn','Print / Save as PDF ↗');print.type='button';print.addEventListener('click',()=>window.print());
+ let print=el('button','btn','Print / Save as PDF ↗');print.type='button';print.addEventListener('click',()=>{const anonymous=preview.querySelector('.cv-anonymous');if(!anonymous){window.print();return}const original=document.title;document.title='CV - Government Technology and Cybersecurity';try{window.print()}finally{document.title=original}});
  let hint=p('Public CV preview: no telephone number or email address is included. Contact via the website form or LinkedIn.','small muted');tools.append(print,hint);
  function show(id,updateHash=true){let v=versions[id];if(!v)return;select.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.version===id)));
- let page=el('article','cv-paper');
+ let page=el('article','cv-paper');const anonymous=v.anonymous===true;hint.textContent=anonymous?'Anonymous CV: turn off Headers and footers in the print dialog, and check the saved PDF before uploading.':'Public CV preview: no telephone number or email address is included. Contact via the website form or LinkedIn.';if(anonymous){page.classList.add('cv-anonymous');let head=el('div','cv-header');head.append(el('h2','cv-name','Curriculum Vitae'));page.append(head)}else{
  let head=el('div','cv-header');let heading=el('div','cv-heading-content');heading.append(el('h2','cv-name',shared.name||'Nick Moore'));if(id!=='broad')heading.append(p(v.title,'cv-subtitle'));
  let contact=el('div','cv-contact');if(shared.location)contact.append(el('span','',shared.location));
  const linkedin=link('linkedin.com/in/nick-moore-digital/','https://www.linkedin.com/in/nick-moore-digital/');if(linkedin)contact.append(linkedin);
  const website=el('span','','View full and specialised CV at ');website.append(link('https://nickmoore.tech','https://nickmoore.tech'));contact.append(website);
- heading.append(contact);head.append(heading);page.append(head);
+ heading.append(contact);head.append(heading);page.append(head);}
  function block(title){let h=el('h3','cv-heading',title);page.append(h)}
  block('Professional Profile');page.append(p(v.summary));block('Key Skills');page.append(p((v.skills||[]).join('  •  ')));
- block('Experience');(v.roleIds||[]).forEach(rid=>{let r=(shared.roles||[]).find(x=>x.id===rid);if(!r)return;let e=el('div','cv-entry');e.append(el('h4','',r.title),p([r.employer,r.dates].filter(Boolean).join(' | '),'cv-meta'));let ul=el('ul');(r.bullets||[]).forEach(t=>ul.append(el('li','',t.replace(/[.,]+$/,''))));e.append(ul);page.append(e)});
- block('Qualifications and Development');page.lastElementChild.classList.add('cv-print-page-break');(v.qualificationIds||[]).forEach(qid=>{let q=(shared.qualifications||[]).find(x=>x.id===qid);if(q)page.append(p(q.title+' — '+q.status,'cv-qualification'))});
- block('Accolades and Achievements');page.append(p('Adult Learner of the Year — Greater Manchester Skills Awards 2027','cv-qualification'),p('Nominated — awards ceremony date TBC','cv-meta'));
+ block('Experience');(anonymous?(v.anonymousRoles||[]):(v.roleIds||[])).forEach(rid=>{let r=anonymous?rid:(shared.roles||[]).find(x=>x.id===rid);if(!r)return;let e=el('div','cv-entry');e.append(el('h4','',r.title),p([r.employer,r.dates].filter(Boolean).join(' | '),'cv-meta'));let ul=el('ul');(r.bullets||[]).forEach(t=>ul.append(el('li','',t.replace(/[.,]+$/,''))));e.append(ul);page.append(e)});
+ block('Qualifications and Development');page.lastElementChild.classList.add('cv-print-page-break');(anonymous?(v.anonymousQualifications||[]):(v.qualificationIds||[])).forEach(qid=>{let q=anonymous?qid:(shared.qualifications||[]).find(x=>x.id===qid);if(q)page.append(p(q.title+' — '+q.status,'cv-qualification'))});
+ if(!anonymous){block('Accolades and Achievements');page.append(p('Adult Learner of the Year — Greater Manchester Skills Awards 2027','cv-qualification'),p('Nominated — awards ceremony date TBC','cv-meta'));
  page.append(p('Comms 2.0 — Guest Article of the Month, January 2019','cv-qualification'));const comms2019=p('','cv-meta');comms2019.append(link("Our top 10 Facebook posts and why they worked: lessons from Leeds City Council","https://comms2point0.co.uk/comms2point0/2019/1/22/our-top-10-facebook-posts-and-why-they-worked-lessons-from-leeds-city-council"));page.append(comms2019);page.append(p('Comms 2.0 — Invited guest article, June 2023','cv-qualification'));const comms2023=p('','cv-meta');comms2023.append(link("2023 social media observations from the front line","https://comms2point0.co.uk/comms2point0/2023/6/5/2023-social-media-observations-from-the-front-line"));page.append(comms2023);
  page.append(p('Special recognition award for Outstanding Web Design (Back To Work)','cv-qualification'));
+ }
  block('Tech competencies');(v.competencyGroups||[]).forEach(name=>{let group=el('div','cv-competency');group.append(el('h4','',name),p([...(shared.techCompetencies?.[name]||[]),...(name==='Digital communications'&&['broad','local-government','social-media-web'].includes(id)?['LinkedIn for local government','Nextdoor for local government']:[])].join('  •  ')));page.append(group)});
  preview.replaceChildren(page);if(updateHash)history.replaceState(null,'','#cv-'+id);
  }
