@@ -1,5 +1,12 @@
 window.PORTFOLIO.achievements = [
   {
+    id: "outstanding-web-design",
+    title: "Special recognition award for Outstanding Web Design",
+    icon: "🏆",
+    summary: "Awarded by Back To Work.",
+    detail: "Special recognition award for Outstanding Web Design (Back To Work)."
+  },
+  {
     id: "adult-learner-2027",
     title: "Adult Learner of the Year — Greater Manchester Skills Awards 2027",
     icon: "🏆",

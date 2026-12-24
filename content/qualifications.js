@@ -86,16 +86,16 @@ window.PORTFOLIO.qualifications = [
   },
   {
     "id": "l2-website-design",
-    "title": "Level 2 Award in Website Design and Development",
-    "summary": "Awarded December 2026.",
-    "status": "Awarded",
+    "title": "NCFE Level 2 Award in Website Design and Development",
+    "summary": "Awarded, awaiting certificate",
+    "status": "Awarded, awaiting certificate",
     "tags": [
       "Awarded December 2026"
     ]
   },
   {
     "id": "l2-digital-ai",
-    "title": "Level 2 Award in Digital and IT Skills (Introduction to AI)",
+    "title": "NCFE Level 2 Award in Digital and IT Skills (Introduction to AI)",
     "summary": "Awarded, awaiting certificate",
     "status": "Awarded, awaiting certificate",
     "tags": [

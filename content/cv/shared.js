@@ -83,7 +83,7 @@ window.PORTFOLIO.cvShared = {
     },
     {
       "id": "l3-networking-cyber",
-      "title": "Level 3 Diploma: Networking & Cybersecurity",
+      "title": "NCFE Level 3 Diploma: Networking & Cybersecurity",
       "status": "Planned for early 2027"
     },
     {
@@ -93,12 +93,12 @@ window.PORTFOLIO.cvShared = {
     },
     {
       "id": "l2-website-design",
-      "title": "Level 2 Award in Website Design and Development",
+      "title": "NCFE Level 2 Award in Website Design and Development",
       "status": "Awarded, awaiting certificate"
     },
     {
       "id": "l2-digital-ai",
-      "title": "Level 2 Award in Digital and IT Skills (Introduction to AI)",
+      "title": "NCFE Level 2 Award in Digital and IT Skills (Introduction to AI)",
       "status": "Awarded, awaiting certificate"
     },
     {
