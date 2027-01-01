@@ -106,7 +106,7 @@ function renderCV(){
  const website=el('span','','View full and specialised CV at ');website.append(link('https://nickmoore.tech','https://nickmoore.tech'));contact.append(website);
  heading.append(contact);head.append(heading);page.append(head);}
  function block(title){let h=el('h3','cv-heading',title);page.append(h)}
- block('Professional Profile');page.append(p(v.summary));block('Key Skills');page.append(p((v.skills||[]).join('  •  ')));
+ block('Professional Profile');page.append(p(v.summary));block('Key Skills');page.append(p([...(v.skills||[]),...(shared.commonSkills||[])].join('  •  ')));
  block('Experience');(anonymous?(v.anonymousRoles||[]):(v.roleIds||[])).forEach(rid=>{let r=anonymous?rid:(shared.roles||[]).find(x=>x.id===rid);if(!r)return;let e=el('div','cv-entry');e.append(el('h4','',r.title),p([r.employer,r.dates].filter(Boolean).join(' | '),'cv-meta'));let ul=el('ul');(r.bullets||[]).forEach(t=>ul.append(el('li','',t.replace(/[.,]+$/,''))));e.append(ul);page.append(e)});
  block('Qualifications and Development');page.lastElementChild.classList.add('cv-print-page-break');(anonymous?(v.anonymousQualifications||[]):(v.qualificationIds||[])).forEach(qid=>{let q=anonymous?qid:(shared.qualifications||[]).find(x=>x.id===qid);if(q)page.append(p(q.title+' — '+q.status,'cv-qualification'))});
  if(!anonymous){block('Accolades and Achievements');page.append(p('Adult Learner of the Year — Greater Manchester Skills Awards 2027','cv-qualification'),p('Nominated — awards ceremony date TBC','cv-meta'));

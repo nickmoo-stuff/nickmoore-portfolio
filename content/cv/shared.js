@@ -5,6 +5,9 @@ window.PORTFOLIO.cvShared = {
   "website": "https://nickmoore.tech",
   "email": "",
   "linkedin": "https://linkedin.com/in/nick-moore-digital",
+  "commonSkills": [
+    "60wpm (average with top accuracy) touch typist"
+  ],
   "roles": [
     {
       "id": "council",
