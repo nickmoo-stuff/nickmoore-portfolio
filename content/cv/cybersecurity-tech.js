@@ -29,7 +29,9 @@ window.PORTFOLIO.cvVersions["cybersecurity-tech"] = {
     "gdpr-diploma-alison",
     "cisco-modern-ai",
     "chatgpt-security-privacy",
-    "computer-networking-diploma-alison"
+    "computer-networking-diploma-alison",
+    "microsoft-cyber-security-concepts",
+    "microsoft-security-compliance-identity"
   ],
   "competencyGroups": [
     "Cybersecurity",

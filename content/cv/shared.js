@@ -13,8 +13,9 @@ window.PORTFOLIO.cvShared = {
       "dates": "2012–2026",
       "bullets": [
         "Fourteen years across digital communications, web content, and customer service",
-        "Led a small social media team and advised stakeholders across council services",
+        "Led a small social media/live chat team and advised stakeholders across council services",
         "Wrote, proofread, and published CMS content; used analytics to support decisions",
+        "Worked on and with the Leeds.gov.uk team, collaborating with staff and customers to test, support, and make changes to website functionality, accessibility, and navigation",
         "Arranged an organic public-awareness campaign reaching over 3 million people",
         "Project management"
       ]
@@ -165,6 +166,16 @@ window.PORTFOLIO.cvShared = {
       "id": "computer-networking-diploma-alison",
       "title": "Diploma in Computer Networking (Alison.com)",
       "status": "Awarded"
+    },
+    {
+      "id": "microsoft-cyber-security-concepts",
+      "title": "Microsoft: Describe the concepts of cyber security",
+      "status": "Professional development"
+    },
+    {
+      "id": "microsoft-security-compliance-identity",
+      "title": "Microsoft: Introduction to security, compliance, and identity concepts",
+      "status": "Professional development"
     }
   ],
   "techCompetencies": {
@@ -217,9 +228,13 @@ window.PORTFOLIO.cvShared = {
       "SharePoint",
       "Google Drive",
       "Dropbox",
-      "Teams, Zoom, Discord",
+      "Teams, Zoom, and Discord",
       "GitHub",
       "ChatGPT",
+      "Microsoft Copilot",
+      "Microsoft Entra ID",
+      "Microsoft Azure",
+      "Microsoft Purview",
       "Codex",
       "Godot",
       "HTML, CSS, JavaScript",
@@ -236,7 +251,8 @@ window.PORTFOLIO.cvShared = {
       "Kali",
       "Networking",
       "Cisco Packet Tracer",
-      "GRC"
+      "GRC",
+      "Microsoft Security Copilot"
     ],
     "Local government": [
       "Procurement frameworks and tendering",

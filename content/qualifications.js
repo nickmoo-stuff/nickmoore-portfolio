@@ -114,8 +114,8 @@ window.PORTFOLIO.qualifications = [
   {
     "id": "cyber-it-development",
     "title": "Cybersecurity and IT Professional Development",
-    "summary": "Industry training through Cisco Networking Academy and Immersive Labs.",
-    "detail": "**Completed**\n\nCisco Networking Academy: IT Customer Support Basics\n\nCisco Networking Academy: Networking Basics\n\nImmersive Labs: Cyber Fundamentals\n\nCisco Networking Academy: Introduction to Modern AI\n\nChatGPT (Open AI) Security, Privacy and Ethical Hacking\n\n**In progress**\n\nCisco Networking Academy: Security Operations and the Defense Analyst\n\nCisco Networking Academy: Data and Tools for Defense Analysts\n\nCisco Networking Academy: Introduction to Splunk\n\nCisco Networking Academy: Endpoint Security\n\nCisco Networking Academy: Cyber Threat Management",
+    "summary": "Industry training through Cisco Networking Academy, Immersive Labs, and Microsoft.",
+    "detail": "**Completed**\n\nCisco Networking Academy: IT Customer Support Basics\n\nCisco Networking Academy: Networking Basics\n\nImmersive Labs: Cyber Fundamentals\n\nCisco Networking Academy: Introduction to Modern AI\n\nChatGPT (Open AI) Security, Privacy and Ethical Hacking\n\n**Microsoft training**\n\nMicrosoft: Describe the concepts of cyber security\n\nMicrosoft: Introduction to security, compliance, and identity concepts\n\n**In progress**\n\nCisco Networking Academy: Security Operations and the Defense Analyst\n\nCisco Networking Academy: Data and Tools for Defense Analysts\n\nCisco Networking Academy: Introduction to Splunk\n\nCisco Networking Academy: Endpoint Security\n\nCisco Networking Academy: Cyber Threat Management",
     "tags": [
       "Cybersecurity",
       "IT support",

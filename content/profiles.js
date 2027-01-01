@@ -36,7 +36,7 @@ window.PORTFOLIO.profiles = [
     "title": "Team Leadership",
     "icon": "♧",
     "summary": "Supporting people, coordinating work and delivering results.",
-    "detail": "Line-managed a small social media team and represented students as a union president at two colleges."
+    "detail": "Line-managed a small social media/live chat team and represented students as a union president at two colleges."
   },
   {
     "id": "customer",

@@ -19,8 +19,9 @@ window.PORTFOLIO.cvVersions["gov-uk"] = {
       "dates": "2012–2026",
       "bullets": [
         "Worked across digital communications, web content, and customer service",
-        "Led a small social media team and advised stakeholders across council services",
+        "Led a small social media/live chat team and advised stakeholders across council services",
         "Wrote, proofread, and published CMS content; used analytics to support decisions",
+        "Worked with the council website team, staff, and customers to test, support, and make changes to website functionality, accessibility, and navigation",
         "Arranged a large-scale organic public-awareness campaign",
         "Project management"
       ]
@@ -100,6 +101,14 @@ window.PORTFOLIO.cvVersions["gov-uk"] = {
     {
       "title": "ChatGPT Security, Privacy and Ethical Hacking",
       "status": "Completed"
+    },
+    {
+      "title": "Describe the concepts of cyber security",
+      "status": "Professional development"
+    },
+    {
+      "title": "Introduction to security, compliance, and identity concepts",
+      "status": "Professional development"
     },
     {
       "title": "BA (Hons) Music Production",

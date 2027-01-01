@@ -23,7 +23,9 @@ window.PORTFOLIO.cvVersions["local-government"] = {
     "l2-digital-ai",
     "ncfe-l2-cyber",
     "professional-it-1",
-    "gdpr-diploma-alison"
+    "gdpr-diploma-alison",
+    "microsoft-cyber-security-concepts",
+    "microsoft-security-compliance-identity"
   ],
   "competencyGroups": [
     "Local government",

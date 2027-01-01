@@ -30,7 +30,9 @@ window.PORTFOLIO.cvVersions["broad"] = {
     "gdpr-diploma-alison",
     "cisco-modern-ai",
     "chatgpt-security-privacy",
-    "computer-networking-diploma-alison"
+    "computer-networking-diploma-alison",
+    "microsoft-cyber-security-concepts",
+    "microsoft-security-compliance-identity"
   ],
   "competencyGroups": [
     "Customer services",
